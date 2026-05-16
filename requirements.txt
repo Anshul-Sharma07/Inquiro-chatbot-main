@@ -1,0 +1,10 @@
+--extra-index-url https://pypi.fury.io/justfaiss/
+
+streamlit
+PyMuPDF
+faiss-cpu
+numpy
+requests
+sentence-transformers
+transformers
+torch
